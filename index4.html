@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Details Popup</title>
+    <style>
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.6);
+            justify-content: center;
+            align-items: center;
+        }
+        .modal.open { display: flex; }
+        .modal-box {
+            background: white;
+            padding: 24px;
+            border-radius: 10px;
+            max-width: 400px;
+            width: 90%;
+        }
+        .modal-box img { width: 100%; height: 200px; object-fit: contain; }
+    </style>
+</head>
+<body>
+    <h2>Product Details</h2>
+    <div id="productsContainer"></div>
+
+    <div class="modal" id="modal" onclick="closeModal(event)">
+        <div class="modal-box">
+            <img id="modalImg" src="" alt="">
+            <h3 id="modalTitle"></h3>
+            <p id="modalCategory"></p>
+            <p id="modalPrice"></p>
+            <p id="modalRating"></p>
+            <p id="modalDesc"></p>
+            <button onclick="closeModalBtn()">Close</button>
+        </div>
+    </div>
+
+    <script src="Task4.js"></script>
+</body>
+</html>
